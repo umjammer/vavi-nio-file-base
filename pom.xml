@@ -3,7 +3,7 @@
 
   <groupId>com.github.fge</groupId>
   <artifactId>vavi-nio-file-base</artifactId>
-  <version>0.0.20</version>
+  <version>0.0.21</version>
 
   <name>vavi-nio-file-base</name>
   <url>https://github.com/umjammer/vavi-nio-file-base</url>
@@ -40,7 +40,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-surefire-plugin</artifactId>
-        <version>3.6.1</version>
+        <version>3.7.0</version>
         <configuration>
           <trimStackTrace>false</trimStackTrace>
           <argLine>
@@ -81,7 +81,7 @@
     <dependency>
       <groupId>com.github.umjammer</groupId>
       <artifactId>vavi-commons</artifactId>
-      <version>1.1.25</version>
+      <version>1.1.26</version>
     </dependency>
 
     <dependency>
