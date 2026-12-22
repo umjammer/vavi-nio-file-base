@@ -9,6 +9,7 @@ package vavi.nio.file;
 import java.io.BufferedInputStream;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
+import java.io.File;
 import java.io.FilterInputStream;
 import java.io.FilterOutputStream;
 import java.io.IOException;
@@ -85,7 +86,9 @@ public interface Util {
      *
      * @see "ignoreAppleDouble"
      */
-    static boolean isAppleDouble(String filename) {
+    static boolean isAppleDouble(String path) {
+        int p = path.lastIndexOf(File.separator);
+        String filename = p > 0 ? path.substring(0, p) : path;
         return filename.startsWith("._") ||
                 filename.equals(".DS_Store") ||
                 filename.equals(".localized") ||
